@@ -1,11 +1,11 @@
 === Silbentrennung ===
 Contributors: MarcDK
 Donate link: https://marc.tv/out/donate
-Tags: hyphens, text formatting, CSS
+Tags: hyphens, text formatting, CSS, Silbentrennung
 Requires at least: 5.0
 Tested up to: 6.7
 Requires PHP: 7.2
-Stable tag: 1.4
+Stable tag: 1.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,5 +29,5 @@ The effectiveness of the `hyphens: auto;` CSS property depends on the browser's 
 
 == Changelog ==
 
-= 1.3 =
+= 1.5 =
 * Initial release.
